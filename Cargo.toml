@@ -1,0 +1,21 @@
+[package]
+name = "ms"
+version = "4.0.0"
+edition = "2021"
+rust-version = "1.70"
+description = "Tiny millisecond conversion utility (Rust port of vercel/ms)"
+license = "MIT"
+readme = "README.md"
+keywords = ["ms", "milliseconds", "duration", "time", "parse"]
+categories = ["date-and-time", "parsing", "command-line-utilities"]
+publish = false
+
+[lib]
+name = "ms"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ms"
+path = "src/main.rs"
+
+[dependencies]
